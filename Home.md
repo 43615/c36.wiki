@@ -39,10 +39,10 @@ I made a custom low-res font to show the concept. The script is intended for pap
 * D4 is a zero-width joiner. It's useful to express characters like Æ (A[+]E) and ß (S[+]S). Interpretation is up to the decoder.
 ### Flags
 * Flags can change the base character grid. They're handled in the order on the reference sheet. @ will rotate the specified row (A-D) by the specified amount, while # will rotate the column (1-9). Custom rotation works by including some characters of the row/column to be rotated in the same block (similar to IDs). For example, @ B4 B8 will rotate row B by two characters (which will turn Es to Gs when encoding).
-* The # will swap two or more characters specified in the same block. If more than two are included, they will be rotated in the order they appear in in the character set.
+* # will swap two or more characters specified in the same block. If more than two are included, they will be rotated in the order they appear in in the character set.
 * To encode a character, you can simply move around the character table using the flags in the order on the reference sheet.
 * An agreed-upon code may also be used for the flags, which is indicated by a lack of arguments for the flags.
-* Additionally, the @ flag may also be used with the current date. For this, the flag must be doubled (@@) and a date can be supplied on the medium (when it's not, the current date is used). The date is used in DD/MM(/YYYY) format (The US should switch) and is applied to the rows of the character table in order from A-D. If a year is specified, it adds to the day and month in the same order.
+* Additionally, the @ flag may also be used with the current date. For this, the flag must be doubled (@@) and a date can be supplied on the medium (when it's not, the current date is used). The date is used in DD/MM(/YYYY) format and is applied to the rows of the character table in order from A-D. If a year is specified, it adds to the day and month in the same order.
 * The curly brackets are used to isolate a stretch of text from all outside flags. Additional flags can be specified within the brackets, but will not carry over to the outside.
 
 This is it for now. Feel free to ask questions and have fun with Code36!
