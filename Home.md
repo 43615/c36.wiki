@@ -19,7 +19,7 @@ I made a custom low-res font to show the concept. The script is intended for pap
 ### General rules
 * The reading direction is left-to-right, top-to-bottom
 * All characters and their diacritics must fit within a square cell
-* A whitespace is a simple middle dot
+* A whitespace is a simple middle dot ·
 * Any character that doesn't make sense is ignored, but can still be used as an ID (see below)
 * Characters marked for deletion are ignored for all purposes
 ### Diacritics
