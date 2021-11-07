@@ -16,7 +16,7 @@ I then shared the code with an equally nerdy friend and we continued development
 Eventually, we had to part ways. I continued the development by myself for a little bit, adding the date code flag (@). I kinda forgot about the project until I looked through my stuff a couple of weeks ago. I became interested again and added the rest of the features you're going to learn about.
 
 ## Reference Sheets
-I made a low-res custom font to serve as a concept. The script is intended for paper.
+I made a low-res custom font to serve as a concept, it's not meant to be pixelated. The script is intended for pen&paper.
 ### Base characters
 ![](http://lostpix.com/img/2019-08/06/es705hy3rluok3uwuafv5b5bw.png)
 ### Diacritics and special characters
