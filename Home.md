@@ -30,7 +30,7 @@ I made a low-res custom font to serve as a concept, it's not meant to be pixelat
 * A whitespace is a simple middle dot ·
 * Any character that doesn't make sense is ignored, but can still be used as an ID (see below)
 * Characters marked as "deleted" are ignored for all purposes
-* Tip: Because the special characters and flags are visually distinct, frequent usage of fakes marked as "deleted" in creative ways is recommended.
+* Tip: Because the special characters and flags are visually distinct from the normal characters, frequent usage of fakes marked as "deleted" in creative ways is recommended.
 ### Diacritics
 * Can be placed anywhere on any character (within the square cell)
 * Always handled first when decoding (resolve all diacritics before doing anything else)
