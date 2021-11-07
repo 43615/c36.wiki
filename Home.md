@@ -42,11 +42,11 @@ I made a low-res custom font to serve as a concept, it's not meant to be pixelat
 * The square brackets act as if every character inside them had a deletion diacritic.
 * The plus sign works well in conjunction with the mirrored brackets. For example, "+abc[def]..." might seem like "def" has something special done to it, but it's actually "abc" that's marked as deleted.
 * The plain text markers are designed to mark non-c36 characters as valid. The contents are completely isolated from influence by c36 characters.
-* The Copy and Goto markers mark a stretch of characters or a point in the text for later use. They require a (fully parsed!) ID character to work. It needs to be next to the marker and separated by whitespaces from the rest of the text (for example Space GotoMarker D2 Space).
-* The EoT character makes all following text on the same medium invalid, but only if read as valid.
+* The Copy and Goto markers mark a stretch of characters or a point in the text for later use. They require a (fully parsed!) ID character to work. It needs to be next to the marker (outside either one for a pair of copy markers) and separated by whitespaces from the rest of the text (for example: "Space GotoMarker D2 Space" or "Space B7 CopyOpen [abc] CopyClose Space"). No character is also a valid ID.
+* The EoT character makes all following text on the same medium invalid, but only if read as valid. Does not invalidate Gotos, which may be used to skip it.
 ### Special base characters
-* The characters C9-D3 can be manually assigned using D5. If some of C9-D3 are included in the same block (similar to IDs), the rest of the characters in that block will be assigned to them (plain text can be used). Otherwise, the characters are assigned to C9-D3 in the order they appear.
-* D4 is a zero-width joiner. It's useful to express characters like Æ (A[+]E) and ß (S[+]S). Interpretation is up to the decoder.
+* The characters C9-D3 can be manually assigned using D5. If some of C9-D3 are included in the same space-separated block (similar to IDs), the rest of the characters in that block will be assigned to them (plain text can be used). Otherwise, the characters are assigned to C9-D3 in the order they appear.
+* D4 is a zero-width joiner. It's useful to express characters like Ä/Æ (A[+]E) and ß (S[+]S). Interpretation is up to the decoder.
 ### Flags
 * Flags can change the base character grid. During encoding, they're handled in the order on the reference sheet (reverse order and direction when decoding). @ will rotate the specified row (A-D) by the specified amount, while $ will rotate columns (1-9). Custom rotation works by including some characters of the row/column to be rotated in the same block (similar to IDs). For example, @ B4 B8 will rotate row B by two characters (which will turn Es to Gs when encoding).
 * \# will swap two or more characters specified in the same block. If more than two are included, they will be rotated in the order they appear in in the character set.
